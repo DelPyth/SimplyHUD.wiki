@@ -1,5 +1,5 @@
 # Q & A:
-# Ok, how do I install this?
+### Ok, how do I install this?
 Go to the "Code" tab and click on "Releases" under this repository's description. Click on the latest release and download the zip file. Then look up a tutorial on YouTube on how to install HUDs.
 
 ### Something's broken...
