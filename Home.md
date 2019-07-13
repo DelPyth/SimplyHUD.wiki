@@ -1,4 +1,4 @@
-### What the heck is this HUD?
+# What the heck is this HUD?
 Well, this HUD is a modified version of the stock HUD with a few changes mainly to the health, ammo, and item meters.
 
 ## What's the use? I already like the stock HUD?
